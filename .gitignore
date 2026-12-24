@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Meeting data and generated files
+uploads/
+outputs/
+meeting_history.json
+*.mp3
+*.wav
+*.m4a
+*.pdf
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Backup files
+app_backup*.py
+app_backup_before_ui.py
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
